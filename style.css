@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+    font-weight: 600;
+}
+
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+
+body{
+    font-family: 'Montserrat', sans-serif;
+    max-width: 1200px;
+    margin: auto;
+}
+.container{
+    margin: 40px auto;
+}
+.nav-menu{
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    gap: 1px;
+}
+.nav-menu>li{
+    height: 50px;
+}
+.nav-menu .menu-item{
+    background: linear-gradient(180deg, rgb(94, 94, 94) 0%, rgba(0, 0, 0, 1) 100%);
+    padding: 0 20px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+.nav-menu>li.dropdown {
+    position: relative;
+}
+.nav-menu>li.dropdown:hover .dropdown-menu {
+    display: block;
+}
+.nav-menu .menu-item:hover{
+    color: #03ee03;
+}
+.nav-menu>li:first-child .menu-item {
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.nav-menu>li:last-child .menu-item {
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.dropdown-menu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0%;
+    min-width: 100%;
+    z-index: 100;
+}
+.menu-item .dropdown-menu .dropdown-item:last-child {
+    border-radius: 0 0 10px 10px;
+}
+.dropdown-menu .dropdown-item{
+    padding: 20px 25px 20px 10px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(180deg, rgb(94, 94, 94) 0%, rgba(0, 0, 0, 1) 100%);
+}
+.flip {
+    transform: scaleX(-1);
+}
+.icon{
+    font-size: 1.5rem;
+    color:#03ee03;
+}
+.dropdown-menu .dropdown-item:hover{
+    color: #03ee03; }
+.dropdown-menu>li:last-child .dropdown-item {
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+/* background: linear-gradient(180deg, rgb(94, 94, 94) 0%, rgba(0, 0, 0, 1) 100%); */
